@@ -1,0 +1,4 @@
+# true  = armor yang di-/off juga tidak tergambar di badan kamu sendiri (third person dan preview player
+#         di inventory). Ikon 2D armor di slot inventory TETAP ada.
+# false = hanya disembunyikan dari pemain lain
+hide-self: true
