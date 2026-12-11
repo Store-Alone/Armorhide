@@ -1,0 +1,22 @@
+name: ArmorHide
+version: '${version}'
+main: dev.armorhide.ArmorHidePlugin
+api-version: '26.1'
+description: Sembunyikan armor kamu dari pemain lain dengan /off dan /on.
+depend: [packetevents]
+
+commands:
+  "off":
+    description: Sembunyikan armor dari pemain lain
+    usage: /off <helmet|chestplate|leggings|boots|all>
+    permission: armorhide.use
+  "on":
+    description: Tampilkan lagi armor ke pemain lain
+    usage: /on <helmet|chestplate|leggings|boots|all>
+    permission: armorhide.use
+
+permissions:
+  armorhide.use:
+    description: Boleh memakai /on dan /off
+    default: true
+    
